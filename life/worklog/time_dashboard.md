@@ -1,6 +1,6 @@
 # Time Dashboard
 
-Updated: 2026-12-03T18:13:07+08:00
+Updated: 2026-12-04T15:08:10+08:00
 
 This dashboard is evidence for weekly journal review. It describes work time allocation; rest, entertainment, open sessions, and sessions needing review are excluded from totals, charts, and rankings.
 
