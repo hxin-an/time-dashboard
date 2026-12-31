@@ -1,6 +1,6 @@
 # Time Dashboard
 
-Updated: 2026-12-31T23:23:50+08:00
+Updated: 2027-01-01T05:27:00+08:00
 
 This dashboard is evidence for weekly journal review. It describes work time allocation; rest, entertainment, open sessions, and sessions needing review are excluded from totals, charts, and rankings.
 
@@ -53,11 +53,11 @@ None
 
 
 ```dataviewjs
-const raw = await dv.io.load("life/worklog/data/time_daily_stats_2026-12.json");
+const raw = await dv.io.load("life/worklog/data/time_daily_stats_2027-01.json");
 const data = JSON.parse(raw);
 let prevData = {days: []};
 try {
-  const prevRaw = await dv.io.load("life/worklog/data/time_daily_stats_2026-11.json");
+  const prevRaw = await dv.io.load("life/worklog/data/time_daily_stats_2026-12.json");
   prevData = JSON.parse(prevRaw);
 } catch (e) {}
 const view = "daily";
@@ -163,11 +163,11 @@ if(view==="trend"){
 
 
 ```dataviewjs
-const raw = await dv.io.load("life/worklog/data/time_daily_stats_2026-12.json");
+const raw = await dv.io.load("life/worklog/data/time_daily_stats_2027-01.json");
 const data = JSON.parse(raw);
 let prevData = {days: []};
 try {
-  const prevRaw = await dv.io.load("life/worklog/data/time_daily_stats_2026-11.json");
+  const prevRaw = await dv.io.load("life/worklog/data/time_daily_stats_2026-12.json");
   prevData = JSON.parse(prevRaw);
 } catch (e) {}
 const view = "weekly";
@@ -273,11 +273,11 @@ if(view==="trend"){
 
 
 ```dataviewjs
-const raw = await dv.io.load("life/worklog/data/time_daily_stats_2026-12.json");
+const raw = await dv.io.load("life/worklog/data/time_daily_stats_2027-01.json");
 const data = JSON.parse(raw);
 let prevData = {days: []};
 try {
-  const prevRaw = await dv.io.load("life/worklog/data/time_daily_stats_2026-11.json");
+  const prevRaw = await dv.io.load("life/worklog/data/time_daily_stats_2026-12.json");
   prevData = JSON.parse(prevRaw);
 } catch (e) {}
 const view = "monthly";
@@ -381,16 +381,16 @@ if(view==="trend"){
 
 近 14 天、本月累積曲線、排名、開始 / 結束時間。
 
-Month: 2026-12  
+Month: 2027-01  
 Week: 2026-12-28 to 2027-01-03
 
 
 ```dataviewjs
-const raw = await dv.io.load("life/worklog/data/time_daily_stats_2026-12.json");
+const raw = await dv.io.load("life/worklog/data/time_daily_stats_2027-01.json");
 const data = JSON.parse(raw);
 let prevData = {days: []};
 try {
-  const prevRaw = await dv.io.load("life/worklog/data/time_daily_stats_2026-11.json");
+  const prevRaw = await dv.io.load("life/worklog/data/time_daily_stats_2026-12.json");
   prevData = JSON.parse(prevRaw);
 } catch (e) {}
 const view = "trend";
@@ -496,9 +496,9 @@ if(view==="trend"){
 
 
 ```dataviewjs
-const months = ["2026-03", "2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11", "2026-12"];
+const months = ["2026-03", "2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11", "2026-12", "2027-01"];
 const view = "year";
-const targetYear = "2026";
+const targetYear = "2027";
 const cats = ["course", "research", "self_study", "language", "leetcode", "admin", "other"];
 const color = {course:"#4f83ff", research:"#2fbf71", self_study:"#8b6cff", language:"#e56ab3", leetcode:"#f59f00", admin:"#8a8f98", other:"#6c757d"};
 const fmt = (min) => { const h = Math.floor((min || 0) / 60); const m = (min || 0) % 60; return h ? `${h}h${m ? " " + m + "m" : ""}` : `${m}m`; };
@@ -572,9 +572,9 @@ rankGrid([
 
 
 ```dataviewjs
-const months = ["2026-03", "2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11", "2026-12"];
+const months = ["2026-03", "2026-04", "2026-05", "2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11", "2026-12", "2027-01"];
 const view = "total";
-const targetYear = "2026";
+const targetYear = "2027";
 const cats = ["course", "research", "self_study", "language", "leetcode", "admin", "other"];
 const color = {course:"#4f83ff", research:"#2fbf71", self_study:"#8b6cff", language:"#e56ab3", leetcode:"#f59f00", admin:"#8a8f98", other:"#6c757d"};
 const fmt = (min) => { const h = Math.floor((min || 0) / 60); const m = (min || 0) % 60; return h ? `${h}h${m ? " " + m + "m" : ""}` : `${m}m`; };
